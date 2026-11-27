@@ -1,6 +1,6 @@
 {
     "name": "@madhanmaaz/udane",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "description": "Udane - a fast, lightweight development server with live reload, built on Fastify.",
     "author": {
         "name": "madhanmaaz",
@@ -25,6 +25,7 @@
         "udane": "lib/bin.js"
     },
     "main": "lib/udane.js",
+    "types": "index.d.ts",
     "engines": {
         "node": ">=20"
     },

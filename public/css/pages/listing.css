@@ -36,21 +36,28 @@ header .logo {
 main {
     flex: 1;
     overflow-y: auto;
-    text-align: left;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    align-content: start;
+    gap: calc(var(--sp) * 2);
 }
 
 main a {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: calc(var(--sp) * 2);
 
-    width: 300px;
-    margin: calc(var(--sp) * 1) 0;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
     padding: calc(var(--sp) * 2) calc(var(--sp) * 3);
 
     background-color: hsl(var(--bg-200));
     border: var(--border);
     border-radius: calc(var(--field-rds) * 1.5);
+
+    transition: background-color 150ms ease;
 }
 
 main a span {
@@ -66,23 +73,9 @@ main a:hover {
 
 main a img {
     width: 18px;
+    flex-shrink: 0;
 }
 
 main a.hide {
     display: none;
-}
-
-footer {
-    text-align: right;
-}
-
-@media (max-width: 640px) {
-    header {
-        flex-direction: column;
-        gap: 0.5rem;
-    }
-
-    main a {
-        width: 100%;
-    }
 }
